@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Writing Tool</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="logo">
+        <span class="logo-icon">✎</span>
+        <h1>AI Writing Tool</h1>
+      </div>
+      <p class="tagline">Enhance your writing in seconds</p>
+    </header>
+
+    <main class="main">
+      <section class="input-section">
+        <label for="user-input" class="input-label">Your text</label>
+        <textarea 
+          id="user-input" 
+          class="input-area" 
+          placeholder="Paste or type your text here..."
+          rows="5"
+        ></textarea>
+      </section>
+
+      <section class="actions-section">
+        <p class="actions-label">What would you like to do?</p>
+        <div class="action-buttons">
+          <button class="action-btn" data-action="improve">
+            <span class="btn-icon">✨</span>
+            Improve
+          </button>
+          <button class="action-btn" data-action="expand">
+            <span class="btn-icon">↔</span>
+            Expand
+          </button>
+          <button class="action-btn" data-action="shorten">
+            <span class="btn-icon">↕</span>
+            Shorten
+          </button>
+          <button class="action-btn" data-action="summarize">
+            <span class="btn-icon">≡</span>
+            Summarize
+          </button>
+          <button class="action-btn" data-action="rewrite">
+            <span class="btn-icon">↻</span>
+            Rewrite
+          </button>
+        </div>
+      </section>
+
+      <section class="output-section">
+        <div class="output-header">
+          <label class="output-label">Result</label>
+          <button class="copy-btn" id="copy-btn" title="Copy to clipboard">
+            <span class="copy-icon">📋</span>
+            <span class="copy-text">Copy</span>
+          </button>
+        </div>
+        <div class="output-area" id="output-area">
+          <div class="output-placeholder" id="output-placeholder">
+            <span class="placeholder-icon">✎</span>
+            <p>Select an action above to transform your text</p>
+          </div>
+          <div class="output-content" id="output-content"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>AI Writing Tool MVP · Demo mode</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
